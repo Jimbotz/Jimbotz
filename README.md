@@ -1,4 +1,4 @@
-<a href="https://jimbotz.com">
+<a href="https://jimbotz.com/en">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./images/jimbotz-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./images/jimbotz-light.svg" />
@@ -13,15 +13,17 @@
 Software engineer (**3+ years**) and **B.Eng. in Artificial Intelligence** ([IPN · UPIIT](https://www.upiit.ipn.mx/), 9.1/10 GPA) based in Tlaxcala, Mexico (Remote / CDMX). I build evaluated LLM agents with role-based security, OCR + LLM extraction pipelines with deterministic verification, PyTorch deep learning models, and production PostgreSQL/PostGIS data systems.
 
 <p>
-  <a href="https://jimbotz.com"><img src="https://img.shields.io/badge/Portfolio-jimbotz.com-D1006B?style=flat-square&logo=googlechrome&logoColor=white" height="24" alt="Portfolio jimbotz.com" /></a>
-  <a href="https://jimbotz.com/cv-jayme-barbosa-ai-en.pdf"><img src="https://img.shields.io/badge/Resume-AI_Engineer-111827?style=flat-square&logo=readdotcv&logoColor=white" height="24" alt="AI Engineer Resume" /></a>
-  <a href="https://jimbotz.com/cv-jayme-barbosa-data-en.pdf"><img src="https://img.shields.io/badge/Resume-Data_Engineer-1F2937?style=flat-square&logo=readdotcv&logoColor=white" height="24" alt="Data Engineer Resume" /></a>
+  <a href="https://jimbotz.com/en"><img src="https://img.shields.io/badge/Portfolio-jimbotz.com%2Fen-D1006B?style=flat-square&logo=googlechrome&logoColor=white" height="24" alt="Portfolio jimbotz.com/en" /></a>
+  <a href="https://jimbotz.com/cv-jayme-barbosa-ai-en.pdf"><img src="https://img.shields.io/badge/Resume-AI_Engineer_(EN)-111827?style=flat-square&logo=readdotcv&logoColor=white" height="24" alt="AI Engineer Resume (EN)" /></a>
+  <a href="https://jimbotz.com/cv-jayme-barbosa-data-en.pdf"><img src="https://img.shields.io/badge/Resume-Data_Engineer_(EN)-1F2937?style=flat-square&logo=readdotcv&logoColor=white" height="24" alt="Data Engineer Resume (EN)" /></a>
   <a href="https://www.linkedin.com/in/jayme-said-barbosa-hern%C3%A1ndez-a535ab20b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NSAyMC40NWgtMy41NXYtNS41N2MwLTEuMzMtLjAzLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4Wk01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzWm0xLjc4IDEzLjAySDMuNTZWOWgzLjU2djExLjQ1Wk0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDBaIi8+PC9zdmc+" height="24" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/Jimbotz/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" height="24" alt="LeetCode" /></a>
   <a href="mailto:jaymesaidbarbosahernandez@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" height="24" alt="Email" /></a>
 </p>
 
-> Versión en español del portafolio y CVs: [jimbotz.com/es](https://jimbotz.com/es) · [CV AI Engineer (ES)](https://jimbotz.com/cv-jayme-barbosa-ai-es.pdf) · [CV Data Engineer (ES)](https://jimbotz.com/cv-jayme-barbosa-data-es.pdf)
+> **English:** [jimbotz.com/en](https://jimbotz.com/en) · [AI Engineer Resume (PDF)](https://jimbotz.com/cv-jayme-barbosa-ai-en.pdf) · [Data Engineer Resume (PDF)](https://jimbotz.com/cv-jayme-barbosa-data-en.pdf)
+>
+> **Español:** [jimbotz.com/es](https://jimbotz.com/es) · [CV AI Engineer (PDF)](https://jimbotz.com/cv-jayme-barbosa-ai-es.pdf) · [CV Data Engineer (PDF)](https://jimbotz.com/cv-jayme-barbosa-data-es.pdf)
 
 ---
 
@@ -53,7 +55,7 @@ Most production systems I build live in private client or government repositorie
 | **9-1-1 ETL & Crime Prediction** | IPN Thesis · SSC Tlaxcala | 3-phase PostGIS ETL (**81,905 → 60,119 clean events**), divisive CHD (100 m grid) + Fuzzy C-Means & ST-GCN forecasting with FastAPI, React & Leaflet dashboards. | [Case Study](https://jimbotz.com/en/proyectos/incidencia-delictiva) |
 | **Multi-Company HR Portal** | ROCA Systems · Production | 3-company platform (~200 employees) in NestJS, Prisma, React 19 & **PostgreSQL 16** (22 tables using `ltree`, `EXCLUDE USING gist` with `daterange`, `citext`, `JSONB + GIN`). | [Case Study](https://jimbotz.com/en/proyectos/portal-rh) |
 | **Terminoz** | Systems Engineering | Native cross-platform terminal in **Rust + GPUI (52k LOC, 11 crates)** with multi-LSP editor, Jupyter kernels, and OS-sandboxed AI agent (`Seatbelt` / `bubblewrap`). | [Case Study](https://jimbotz.com/en/proyectos/terminoz) |
-| **Sillódromo & Subtítulos EN→ES** | Open Source · CV & Rust | WCAG 2.1 AAA MediaPipe 30 FPS gaze/face controller (fixed **~98 MB/s** memory leak) & 100% local CPU Rust live EN→ES desktop captions (Whisper + Opus-MT). | [Sillódromo](https://github.com/Jimbotz/sillodromo) · [Subtítulos](https://github.com/Jimbotz/subtitulos-en) |
+| **Sillódromo & Subtítulos EN→ES** | Open Source · CV & Rust | WCAG 2.1 AAA MediaPipe 30 FPS gaze/face controller (fixed **~98 MB/s** memory leak) & 100% local CPU Rust live EN→ES desktop captions (Whisper + Opus-MT). | [Sillódromo](https://github.com/Jimbotz/sillodromo) · [Subtítulos](https://github.com/Jimbotz/subtitulos-en) · [Case Study](https://jimbotz.com/en/proyectos/subtitulos-en) |
 
 ---
 
