@@ -67,8 +67,8 @@ Most production systems I build live in private client or government repositorie
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 ![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-111827?style=flat-square&logo=ollama&logoColor=white)
-![JSON Schema](https://img.shields.io/badge/JSON_Schema-1F2937?style=flat-square&logo=json&logoColor=white)
-<sub>&nbsp;·&nbsp;ReAct Agents · RAG (BM25) · LLM Evals & Red Teaming · Local Models (Gemma, Qwen)</sub>
+![JSON Schema](https://img.shields.io/badge/JSON_Schema-1F2937?style=flat-square&logo=json&logoColor=white)<br/>
+<sub>ReAct Agents · RAG (BM25) · LLM Evals & Red Teaming · Local Models (Gemma, Qwen)</sub>
 
 **ML & Computer Vision**
 
@@ -76,8 +76,8 @@ Most production systems I build live in private client or government repositorie
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=mediapipe&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-<sub>&nbsp;·&nbsp;Spatiotemporal Modeling (ST-GCN, Divisive CHD, Fuzzy C-Means)</sub>
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)<br/>
+<sub>Spatiotemporal Modeling (ST-GCN, Divisive CHD, Fuzzy C-Means)</sub>
 
 **Data & Databases**
 
@@ -85,10 +85,10 @@ Most production systems I build live in private client or government repositorie
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite_WAL-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![dbt](https://custom-icon-badges.demolab.com/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![dbt](https://custom-icon-badges.demolab.com/badge/dbt-262A38?style=flat-square&logo=dbt)
 ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-<sub>&nbsp;·&nbsp;PostGIS · `ltree` / `GiST EXCLUDE` / `JSONB+GIN` · Debezium CDC · BullMQ</sub>
+![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)<br/>
+<sub>PostGIS · `ltree` / `GiST EXCLUDE` / `JSONB+GIN` · Debezium CDC · BullMQ</sub>
 
 **Backend & Systems**
 
@@ -103,8 +103,8 @@ Most production systems I build live in private client or government repositorie
 ![Tauri](https://img.shields.io/badge/Tauri_2-24C8D8?style=flat-square&logo=tauri&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
-<sub>&nbsp;·&nbsp;GPUI · SQL · Automated & Security Testing</sub>
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)<br/>
+<sub>GPUI · SQL · Automated & Security Testing</sub>
 
 **Cloud & DevOps**
 
@@ -118,8 +118,8 @@ Most production systems I build live in private client or government repositorie
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-<sub>&nbsp;·&nbsp;Cloud Vision & Geocoding · S3 / Garage · Cloudflare Workers & Tunnel</sub>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)<br/>
+<sub>Cloud Vision & Geocoding · S3 / Garage · Cloudflare Workers & Tunnel</sub>
 
 ---
 
